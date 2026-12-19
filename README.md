@@ -7,6 +7,18 @@ computer, NAS, or WorkBuddy on your phone — where your own agent reads them ov
 Not a consumer gadget with a cloud account: the firmware is open (GPL-3.0), the protocol is
 documented, and you choose where the data lands.
 
+## Repository layout
+
+```
+firmware/    ESP-IDF project (P4 main + C5 coprocessor) — GPL-3.0
+  components/{hal,board,app,service}   hal = interfaces, board = bring-up, app = modes/pages, service = sync/ble/ha
+host/        host-side tools + MCP server — MIT
+docs/        architecture, pinout, http-api, mcp, display-format — CC-BY-4.0
+examples/    three minimum examples
+hardware/    what is public about the board (block diagram, pinout) — schematic not released
+tools/       dev scripts (image → 6-colour, preview, logs)
+```
+
 ## Status (early — read this first)
 
 - ✅ Runs on a **dev board**: audio recording (10-min WAV segments), camera capture, 6-colour

@@ -1,0 +1,3 @@
+# Python 3.10+
+# stdlib only for mcp_server.py
+# transcribe.py shells out to whisper.cpp (whisper-cli)
