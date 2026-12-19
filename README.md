@@ -60,6 +60,12 @@ WorkBuddy's cloud mode, audio and text go to that service — we say so plainly.
 - [Why ESP32-P4 + C5 (and not S3 + C6)](docs/why-p4-c5.md)
 - [Architecture](docs/architecture.md) · [MCP tools](docs/mcp.md) · [HTTP API](docs/http-api.md) · [Pinout (draft)](docs/pinout.md) · [Display format](docs/display-format.md)
 
+## Community
+
+- **Discussions** (questions, ideas, show and tell): https://github.com/zhalife/zha/discussions
+- **Issues** (bugs, hardware reports): use the templates
+- Ground rules: [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+
 ## Known risks (we would rather you hear this from us)
 
 1. Cloth-rub and wind noise at chest position — dual mic + AEC alone will not fix it
