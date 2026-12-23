@@ -11,6 +11,8 @@
 不是"ESP32 版 Looki"，是一个**开源、可刷、可接任何 AI 的采集节点**。
 
 **官网** — https://rijidot.com · 交互演示 https://rijidot.com/demo
+**域名** — `rijidot.com` 是主域（本仓库 Homepage 填的就是它）；`zha.life` 是旧域，仍在保留期内，
+所有路径 301 跳到 `rijidot.com`，旧链接不会断。
 
 ### 现在的状态（别误会，这是早期）
 - ✅ 固件在**开发板**上跑通：录制（WAV 分段）、摄像头、六色墨水屏 UI、局域网传输、MCP server（4 个工具）、本地转写（whisper.cpp）

@@ -7,7 +7,9 @@ computer, NAS, or WorkBuddy on your phone — where your own agent reads them ov
 Not a consumer gadget with a cloud account: the firmware is open (GPL-3.0), the protocol is
 documented, and you choose where the data lands.
 
-**Website** — https://rijidot.com (English) · https://rijidot.com/en · interactive demo: https://rijidot.com/en/demo
+**Website** — https://rijidot.com · https://rijidot.com/en · interactive demo: https://rijidot.com/en/demo
+**Domains** — `rijidot.com` is the primary site (this repo's Homepage). `zha.life` is our older
+alias: it stays registered and 301-redirects every path to `rijidot.com`, so old links keep working.
 
 ## Repository layout
 
