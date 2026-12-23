@@ -1,6 +1,6 @@
-# Zha — a pocket capture node for your local AI
+# Rijidot — for the days you almost forgot
 
-Zha is a 46.5 mm round device you wear on a cord or a collar clip. It records audio by default,
+Rijidot (*rìjì* 日记 is Chinese for diary; the dot is the disc) is a 46.5 mm round device you wear on a cord or a collar clip. It records audio by default,
 keeps the camera off unless you switch modes on your phone, and hands the files to your own
 computer, NAS, or WorkBuddy on your phone — where your own agent reads them over MCP.
 
@@ -87,4 +87,4 @@ Issues and PRs welcome; see `docs/` for the protocol and `ROADMAP.md` for what i
 - Host tools / MCP server: **MIT** (see `host/LICENSE`)
 - Protocol & pinout docs: **CC-BY-4.0**
 - Hardware design files (schematic, PCB, BOM): not released
-- "札" / "Zha" and the logo are trademarks and are not covered by these licenses
+- "札" / "Rijidot" and the logo are trademarks and are not covered by these licenses
