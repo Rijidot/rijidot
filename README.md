@@ -7,6 +7,8 @@ computer, NAS, or WorkBuddy on your phone — where your own agent reads them ov
 Not a consumer gadget with a cloud account: the firmware is open (GPL-3.0), the protocol is
 documented, and you choose where the data lands.
 
+**Website** — https://rijidot.com (English) · https://rijidot.com/en · interactive demo: https://rijidot.com/en/demo
+
 ## Repository layout
 
 ```
