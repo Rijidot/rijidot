@@ -8,6 +8,11 @@ Thanks for looking. This is a small hardware project in early stage — issues a
 - **Host tools** (transcription, MCP server) → `host/` (MIT)
 - **Firmware** → `firmware/` (GPL-3.0) — the HAL layer is `firmware/components/hal/`
 
+## Where to find us (domains)
+- **Main site**: https://rijidot.com — English: https://rijidot.com/en — interactive demo: https://rijidot.com/en/demo
+- **Old domain**: https://zha.life — still registered; every path 301-redirects to `rijidot.com`, so old links keep working
+- **Repo**: https://github.com/zhalife/zha — Discussions for questions and ideas, Issues for bugs
+
 ## Ground rules
 1. **Be specific.** "It does not work" is not a report — give board revision, firmware version, log, and what you expected.
 2. **No surreptitious recording.** We will not merge features or discuss use cases built around recording people without their knowledge. If in doubt, ask about local law.
