@@ -1,10 +1,10 @@
-# 札 / Rijidot — 可改造的随身记录节点（中文版）
+# 瑞吉豆 / Rijidot — 本地 AI 的入口（中文版）
 
 > This is the Chinese version of the README. English: [README.md](README.md)
 
 
 
-## 札 / Rijidot — 一个可改造的随身记录节点
+## 瑞吉豆 / Rijidot — 本地 AI 的入口
 
 **一句话**：一枚 46.5mm 的圆盘，挂在胸前录音（相机可选，默认关），回家用 Wi-Fi 或底座触点把素材交到你自己的电脑 / NAS / 手机上的 WorkBuddy，通过 MCP 交给你自己的 Agent。
 

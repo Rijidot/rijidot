@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-札 · 本地转写：一天的录音 → transcript.json（时间戳 + 文字）
+瑞吉豆 · 本地转写：一天的录音 → transcript.json（时间戳 + 文字）
 
 用 whisper.cpp（whisper-cli）在**你自己电脑**上跑，不出网。
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-札 · MCP server（stdio）—— 让你的 agent 读你的一天
+瑞吉豆 · MCP server（stdio）—— 让你的 agent 读你的一天
 
 给 WorkBuddy / Claude / 任意 MCP 客户端用。本地 stdio，数据不出这台电脑。
 
@@ -145,7 +145,7 @@ def tool_screen(text: str = "") -> str:
 TOOLS = [
     {
         "name": "zha_search",
-        "description": "在札（Zha）的本地转写里搜索关键词，返回匹配的时间与文字。数据在用户自己的电脑上。",
+        "description": "在瑞吉豆（Rijidot）的本地转写里搜索关键词，返回匹配的时间与文字。数据在用户自己的电脑上。",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -170,7 +170,7 @@ TOOLS = [
     },
     {
         "name": "zha_screen",
-        "description": "把一句话推到札胸前的六色墨水屏上（设备离线会失败）。",
+        "description": "把一句话推到瑞吉豆胸前的六色墨水屏上（设备离线会失败）。",
         "inputSchema": {
             "type": "object",
             "properties": {"text": {"type": "string", "description": "要显示的一行字（≤24 字）"}},
