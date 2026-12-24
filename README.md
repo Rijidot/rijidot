@@ -4,6 +4,8 @@ Rijidot (*rìjì* 日记 is Chinese for diary; the dot is the disc) is a 46.5 mm
 keeps the camera off unless you switch modes on your phone, and hands the files to your own
 computer, NAS, or WorkBuddy on your phone — where your own agent reads them over MCP.
 
+Chinese name: **瑞吉豆** (ruì jí dòu) — same sound as *ri-ji-dot*.
+
 Not a consumer gadget with a cloud account: the firmware is open (GPL-3.0), the protocol is
 documented, and you choose where the data lands.
 
