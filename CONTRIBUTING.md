@@ -10,7 +10,6 @@ Thanks for looking. This is a small hardware project in early stage — issues a
 
 ## Where to find us (domains)
 - **Main site**: https://rijidot.com — English: https://rijidot.com/en — interactive demo: https://rijidot.com/en/demo
-- **Old domain**: https://zha.life — still registered; every path 301-redirects to `rijidot.com`, so old links keep working
 - **Repo**: https://github.com/Rijidot/rijidot — Discussions for questions and ideas, Issues for bugs
 
 ## Ground rules

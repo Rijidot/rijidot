@@ -143,7 +143,7 @@ host/                     主机端（Python）：mcp_server.py、transcribe.py 
 - 设备离线时进队列、上线补推（主机侧已有 `ha_hook.py` 逻辑，固件侧给接收端）
 
 ### F13 主机端（Python，已有原型，可改）
-- `host/mcp_server.py`（stdio MCP，4 个工具）：`zha_search` / `zha_day` / `zha_todos` / `zha_screen`
+- `host/mcp_server.py`（stdio MCP，4 个工具）：`rijidot_search` / `rijidot_day` / `rijidot_todos` / `rijidot_screen`
 - `host/transcribe.py`：whisper.cpp 本地转写 → `transcript.json`
 - 数据目录 `~/zettel-data/YYYYMMDD/`（wav / jpg / mp4 / transcript.json / summary.md）
 - 待补：接收端分块上传 + 校验；日记/纪要生成

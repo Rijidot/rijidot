@@ -5,10 +5,10 @@
 给 WorkBuddy / Claude / 任意 MCP 客户端用。本地 stdio，数据不出这台电脑。
 
 工具：
-  zha_search   在转写里搜（可选天数范围）
-  zha_day      某一天的时间线（照片 + 录音 + 转写 + 总结）
-  zha_todos    待办列表
-  zha_screen   把一句话推到胸前那块屏（设备离线时返回 ok=false）
+  rijidot_search   在转写里搜（可选天数范围）
+  rijidot_day      某一天的时间线（照片 + 录音 + 转写 + 总结）
+  rijidot_todos    待办列表
+  rijidot_screen   把一句话推到胸前那块屏（设备离线时返回 ok=false）
 
 数据目录：~/zettel-data/YYYYMMDD/
   *.jpg / *.wav            抓拍与录音（文件名含时间 HHMMSS）
@@ -144,7 +144,7 @@ def tool_screen(text: str = "") -> str:
 
 TOOLS = [
     {
-        "name": "zha_search",
+        "name": "rijidot_search",
         "description": "在瑞吉豆（Rijidot）的本地转写里搜索关键词，返回匹配的时间与文字。数据在用户自己的电脑上。",
         "inputSchema": {
             "type": "object",
@@ -156,7 +156,7 @@ TOOLS = [
         },
     },
     {
-        "name": "zha_day",
+        "name": "rijidot_day",
         "description": "某一天的时间线：照片数、录音数、转写片段、当天总结。",
         "inputSchema": {
             "type": "object",
@@ -164,12 +164,12 @@ TOOLS = [
         },
     },
     {
-        "name": "zha_todos",
+        "name": "rijidot_todos",
         "description": "读出待办列表（todos.json）。",
         "inputSchema": {"type": "object", "properties": {}},
     },
     {
-        "name": "zha_screen",
+        "name": "rijidot_screen",
         "description": "把一句话推到瑞吉豆胸前的六色墨水屏上（设备离线会失败）。",
         "inputSchema": {
             "type": "object",
@@ -181,13 +181,13 @@ TOOLS = [
 
 
 def call_tool(name: str, args: dict) -> str:
-    if name == "zha_search":
+    if name == "rijidot_search":
         return tool_search(args.get("query", ""), int(args.get("days", 7)))
-    if name == "zha_day":
+    if name == "rijidot_day":
         return tool_day(args.get("date", ""))
-    if name == "zha_todos":
+    if name == "rijidot_todos":
         return tool_todos()
-    if name == "zha_screen":
+    if name == "rijidot_screen":
         return tool_screen(args.get("text", ""))
     return f"未知工具：{name}"
 
@@ -205,7 +205,7 @@ def handle(msg: dict):
         return reply({"jsonrpc": "2.0", "id": mid, "result": {
             "protocolVersion": "2024-11-05",
             "capabilities": {"tools": {}},
-            "serverInfo": {"name": "zha", "version": VERSION},
+            "serverInfo": {"name": "rijidot", "version": VERSION},
         }})
     if method in ("notifications/initialized", "initialized"):
         return None

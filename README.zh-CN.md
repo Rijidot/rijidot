@@ -11,8 +11,7 @@
 不是"ESP32 版 Looki"，是一个**开源、可刷、可接任何 AI 的采集节点**。
 
 **官网** — https://rijidot.com · 交互演示 https://rijidot.com/demo
-**域名** — `rijidot.com` 是主域（本仓库 Homepage 填的就是它）；`zha.life` 是旧域，仍在保留期内，
-所有路径 301 跳到 `rijidot.com`，旧链接不会断。
+**域名** — `rijidot.com`（本仓库 Homepage 填的就是它）。
 
 ### 现在的状态（别误会，这是早期）
 - ✅ 固件在**开发板**上跑通：录制（WAV 分段）、摄像头、六色墨水屏 UI、局域网传输、MCP server（4 个工具）、本地转写（whisper.cpp）
@@ -29,7 +28,7 @@
                                         │
                     手机 WorkBuddy  /  你的电脑  /  NAS（落点自选）
                                         │
-                              MCP tools: zha_search / zha_day / zha_todos / zha_screen
+                              MCP tools: rijidot_search / rijidot_day / rijidot_todos / rijidot_screen
 ```
 - **默认只录音**；在手机上切「录音 + 照片」（按 2/6/12 张每小时自动抓拍）或「录音 + 视频」（1080p H.264 短片）
 - **红色开关**：拨到停 = 停录 + 麦克风断电（不是软件静音）

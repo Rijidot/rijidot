@@ -10,8 +10,7 @@ Not a consumer gadget with a cloud account: the firmware is open (GPL-3.0), the 
 documented, and you choose where the data lands.
 
 **Website** — https://rijidot.com · https://rijidot.com/en · interactive demo: https://rijidot.com/en/demo
-**Domains** — `rijidot.com` is the primary site (this repo's Homepage). `zha.life` is our older
-alias: it stays registered and 301-redirects every path to `rijidot.com`, so old links keep working.
+**Domain** — `rijidot.com` is the site and this repo's Homepage.
 
 ## Repository layout
 
@@ -60,7 +59,7 @@ WorkBuddy's cloud mode, audio and text go to that service — we say so plainly.
 
 ## MCP tools
 
-`zha_search` · `zha_day` · `zha_todos` · `zha_screen`
+`rijidot_search` · `rijidot_day` · `rijidot_todos` · `rijidot_screen`
 
 ## Docs
 - [Why ESP32-P4 + C5 (and not S3 + C6)](docs/why-p4-c5.md)
