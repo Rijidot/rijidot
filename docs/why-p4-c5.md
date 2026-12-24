@@ -19,4 +19,4 @@ Building a 46.5 mm disc: 48 kHz/24-bit dual digital mics, 2 MP camera (MIPI), 1.
 
 **Still unmeasured**: SDIO/Wi-Fi throughput, C5 power-up time, real battery life at 48k/24-bit, cloth-rub and wind noise.
 
-Repo (README, architecture, pinout draft; firmware GPL-3.0): https://github.com/zhalife/zha
+Repo (README, architecture, pinout draft; firmware GPL-3.0): https://github.com/Rijidot/rijidot

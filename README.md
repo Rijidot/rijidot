@@ -68,7 +68,7 @@ WorkBuddy's cloud mode, audio and text go to that service — we say so plainly.
 
 ## Community
 
-- **Discussions** (questions, ideas, show and tell): https://github.com/zhalife/zha/discussions
+- **Discussions** (questions, ideas, show and tell): https://github.com/Rijidot/rijidot/discussions
 - **Issues** (bugs, hardware reports): use the templates
 - Ground rules: [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
