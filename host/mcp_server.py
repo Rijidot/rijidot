@@ -10,7 +10,7 @@
   rijidot_todos    待办列表
   rijidot_screen   把一句话推到胸前那块屏（设备离线时返回 ok=false）
 
-数据目录：~/zettel-data/YYYYMMDD/
+数据目录：~/rijidot-data/YYYYMMDD/
   *.jpg / *.wav            抓拍与录音（文件名含时间 HHMMSS）
   transcript.json          可选，{"segments":[{"time":"09:12","text":"..."}]}
   summary.md               可选，当天的日记/总结
@@ -23,7 +23,7 @@ import re
 import sys
 import time
 
-DATA = os.path.expanduser("~/zettel-data")
+DATA = os.path.expanduser("~/rijidot-data")
 HOST_DIR = os.path.dirname(os.path.abspath(__file__))
 VERSION = "0.1.0"
 

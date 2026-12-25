@@ -9,7 +9,7 @@
     python3 transcribe.py --all                 # 所有天
     python3 transcribe.py --day 20261210 --model /path/ggml-large-v3-turbo-q5_0.bin
 
-输出：~/zettel-data/YYYYMMDD/transcript.json
+输出：~/rijidot-data/YYYYMMDD/transcript.json
     {"segments":[{"time":"09:12","text":"..."}], "source":"whisper.cpp"}
 
 跳过：太短/太安静的片段（避免 whisper 在静音上编「谢谢观看」这类词）。
@@ -23,8 +23,8 @@ import sys
 import tempfile
 import wave
 
-DATA = os.path.expanduser("~/zettel-data")
-DEFAULT_MODEL = os.environ.get("ZHA_WHISPER_MODEL") or os.path.expanduser("~/models/ggml-large-v3-turbo-q5_0.bin")
+DATA = os.path.expanduser("~/rijidot-data")
+DEFAULT_MODEL = os.environ.get("RIJIDOT_WHISPER_MODEL") or os.path.expanduser("~/models/ggml-large-v3-turbo-q5_0.bin")
 
 # whisper 在静音/噪声上常见的幻觉词（出现就丢）
 JUNK = ("谢谢观看", "谢谢收看", "请不吝点赞", "字幕由", "Amara", "订阅", "谢谢大家", "字幕志愿者")

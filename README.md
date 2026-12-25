@@ -92,4 +92,4 @@ Issues and PRs welcome; see `docs/` for the protocol and `ROADMAP.md` for what i
 - Host tools / MCP server: **MIT** (see `host/LICENSE`)
 - Protocol & pinout docs: **CC-BY-4.0**
 - Hardware design files (schematic, PCB, BOM): not released
-- "札" / "Rijidot" and the logo are trademarks and are not covered by these licenses
+- "瑞吉豆" / "Rijidot" and the logo are trademarks and are not covered by these licenses

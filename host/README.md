@@ -5,9 +5,9 @@ Runs on **your** machine. Nothing here talks to a vendor cloud.
 | file | what it does |
 |---|---|
 | `mcp_server.py` | stdio MCP server: `rijidot_search` · `rijidot_day` · `rijidot_todos` · `rijidot_screen` |
-| `transcribe.py` | local transcription with whisper.cpp → `~/zettel-data/YYYYMMDD/transcript.json` |
+| `transcribe.py` | local transcription with whisper.cpp → `~/rijidot-data/YYYYMMDD/transcript.json` |
 
-Data layout: `~/zettel-data/YYYYMMDD/` — audio (wav), photos (jpg), `transcript.json`, optional summary.
+Data layout: `~/rijidot-data/YYYYMMDD/` — audio (wav), photos (jpg), `transcript.json`, optional summary.
 
 ## Run
 
